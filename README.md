@@ -26,7 +26,7 @@ An end-to-end Machine Learning web application that detects anomalous credit car
 
 ### 1. Clone Repository & Setup Environment
 ```bash
-git clone <>
+git clone <https://github.com/vushabhjain/credit-card-fraud-detectio.git>
 cd fraud_detection_project
 python3 -m venv venv
 source venv/bin/activate
